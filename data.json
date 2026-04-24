@@ -1,0 +1,207 @@
+{
+    "profile": {
+        "profileName": "VEDANT_DHOBLE",
+        "name": "VEDANT DHOBLE",
+        "role": "FULL STACK JAVA DEV",
+        "tagline": "Architecting robust backend systems and scalable web solutions with precision code. Specialized in high-performance Java ecosystems.",
+        "status": "online",
+        "availability": "HIRE_ME_NOW()",
+        "location": "Nagpur, Maharashtra",
+        "email": "vedantdhoble04@gmail.com",
+        "socials": {
+            "github": "https://github.com/VedantDhoble",
+            "linkedin": "https://www.linkedin.com/in/vedantdhoble",
+            "leetcode": "https://leetcode.com/u/vedantdhoble04/",
+            "ninja": "https://www.naukri.com/mnjuser/profile?id=&altresid"
+        },
+        "stats": {
+            "years_exp": "0",
+            "projects": "6+",
+            "freelance": "0",
+            "chai": "∞"
+        }
+    },
+    "hero": {
+        "title_line1": "FULL",
+        "title_line2": "STACK",
+        "title_line3": "JAVA",
+        "title_line4": "DEV",
+        "image": "./Profile_img.png",
+        "code_badge": {
+            "class": "Developer",
+            "level": "Fresher",
+            "stack": "Java"
+        }
+    },
+    "marquee": [
+        "MICROSERVICES", "DOCKER", "REACT", "SPRING", "SPRING BOOT", "JAVA", "POSTMAN", "GITHUB"
+    ],
+    "bento": [
+        {
+            "id": "01",
+            "title": "BACKEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "tags": ["Java", "Spring", "Spring MVC", "Spring Boot"],
+            "icon": "server",
+            "cols": 2
+        },
+        {
+            "id": "02",
+            "title": "FRONTEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "tags": ["React.js", "Vite.js", "Tailwind CSS", "CSS", "HTML"],
+            "icon": "layers",
+            "cols": 1
+        },
+        {
+            "id": "03",
+            "title": "DATABASE_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "tags": ["Oracle", "MySQL"],
+            "icon": "database",
+            "cols": 1
+        }
+    ],
+    "projects": [
+        {
+            "id": "01",
+            "title": "BACKEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+            "tags": ["Java 21", "Spring Claud"],
+            "links": {
+                "source_code": "#",
+                "live_demo": "#"
+            },
+            "featured": true
+        },
+        {
+            "id": "02",
+            "title": "BACKEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+            "tags": ["Java 21", "Spring Claud"],
+            "links": {
+                "view_source": "#"
+            },
+            "status": "container_status: HEALTHY",
+            "featured": false
+        },
+        {
+            "id": "03",
+            "title": "BACKEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+            "tags": ["Java 21", "Spring Claud"],
+            "links": {
+                "details": "#"
+            },
+            "featured": false
+        },
+        {
+            "id": "01",
+            "title": "BACKEND_ARCH",
+            "description": "Designing scalable microservices using Spring Boot and Quarkus. Implementation of event-driven architectures with Apache Kafka.",
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=2070&auto=format&fit=crop",
+            "tags": ["Java 21", "Spring Claud"],
+            "links": {
+                "details": "#"
+            },
+            "stats": {
+                "accuracy": "99.8%",
+                "latency": "12ms"
+            },
+            "featured": false
+        }
+    ],
+    "about": {
+        "bio": [
+        "Current State: Senior Java Developer obsessed with clean architecture and scalable systems. I don't just write code; I engineer solutions that withstand high-load environments.",
+        "Philosophy: Complexity is the enemy. My approach combines the raw efficiency of Brutalist design with the precision of Swiss typography—stripping away the non-essential to focus on performance and usability.",
+        "Mission: To build robust backends that serve as the backbone for modern digital infrastructure. From microservices orchestration to legacy refactoring, I ensure every byte counts."
+        ],
+        "terminal": {
+        "user": "vedantdhoble@dev:~$",
+        "commands": [
+                { "cmd": "cat philosophy.txt", "output": "\"Simplicity is the ultimate sophistication.\"" },
+                { "cmd": "./run_efficiency.sh", "output": "> Allocating resources... [OK]\n> Optimizing algorithms... [OK]\n> Deploying to production... [READY]" }
+            ]
+        },
+        "timeline": [
+            {
+                "year": "2024",
+                "label": "PRESENT_DAY",
+                "role": "SENIOR JAVA ARCHITECT",
+                "company": "TechFlow System Inc.",
+                "details": ["Led migration of monolith to microservices.", "Reduced latency by 40% via reactive programming."]
+            },
+            {
+                "year": "2021",
+                "label": "V_2.0",
+                "role": "LEAD BACKEND DEVELOPER",
+                "company": "Nebula FinTech",
+                "details": ["Architected high-frequency trading engine.", "Managed team of 5 developers."]
+            },
+            {
+                "year": "2018",
+                "label": "V_1.0",
+                "role": "JAVA DEVELOPER",
+                "company": "Global Corp Software",
+                "details": ["Developed REST APIs for enterprise clients.", "Implemented CI/CD pipelines with Jenkins."]
+            },
+            {
+                "year": "2016",
+                "label": "INIT_SEQUENCE",
+                "role": "COMPUTER SCIENCE B.S.",
+                "company": "MIT (Massachusetts Institute of Technology)",
+                "details": []
+            }
+        ]
+    },
+    "stack": {
+        "categories": [
+            {
+                "name": "JAVA",
+                "version": "v21.0.1",
+                "icon": "coffee",
+                "items": ["Core Language", "Multithreading", "JVM Tuning"]
+            },
+            {
+                "name": "SPRING",
+                "version": "v3.2.0",
+                "icon": "cpu",
+                "items": ["Spring Boot", "Spring Cloud", "Spring Security"]
+            },
+            {
+                "name": "DOCKER",
+                "version": "v24.0",
+                "icon": "box",
+                "items": ["Containerization", "Docker Compose", "Multi-stage builds"]
+            },
+            {
+                "name": "JAV",
+                "version": "v21.0.1",
+                "icon": "coffee",
+                "items": ["Core Language", "Multithreading", "JVM Tuning"]
+            },
+            {
+                "name": "SPRING",
+                "version": "v3.2.0",
+                "icon": "cpu",
+                "items": ["Spring Boot", "Spring Cloud", "Spring Security"]
+            },
+            {
+                "name": "DOCKER",
+                "version": "v24.0",
+                "icon": "box",
+                "items": ["Containerization", "Docker Compose", "Multi-stage builds"]
+            }
+        ],
+        "system_health": {
+            "uptime": "99.9%",
+            "learning": "ACTIVE",
+            "current_goal": "RUST_MASTERY",
+            "progress": 78
+        }
+    }
+}

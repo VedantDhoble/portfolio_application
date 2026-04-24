@@ -1,0 +1,26 @@
+import { Activity, Anchor, ArrowRight, Box, Cloud, Code2, Coffee, Cpu, Database, Disc, Download, Github, Layers, Linkedin, Menu, Monitor, Network, Server, Terminal, Twitter, X, Zap } from "lucide-react";
+
+export const Icons = {
+    terminal: Terminal,
+    database: Database,
+    cloud: Cloud,
+    zap: Zap,
+    coffee: Coffee,
+    cpu: Cpu,
+    network: Network,
+    anchor: Anchor,
+    box: Box,
+    arrowRight: ArrowRight,
+    download: Download,
+    menu: Menu,
+    close: X,
+    github: Github,
+    linkdin: Linkedin,
+    twitter: Twitter,
+    disc: Disc,
+    monitor: Monitor,
+    activity: Activity,
+    server: Server,
+    code: Code2,
+    layers: Layers,
+}
